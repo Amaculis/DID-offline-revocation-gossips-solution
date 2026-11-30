@@ -73,7 +73,7 @@ Edit `PARAMS` in [main.py](main.py) to change network size, TTL, dead ratio, etc
 
 ## See it in action: a festival example
 
-Imagine a festival where ticket scanners (the **verifiers**) have patchy mobile coverage: some are offline for hours and 30 % have no signal at all. At 00:10 the organiser (the **issuer**) revokes a stolen ticket. Each panel below shows the same 60 scanners; **red scanners would still accept the stolen ticket, green ones know it is revoked**. Squares are scanners with no internet.
+Imagine a festival where ticket scanners (the **verifiers**) have patchy mobile coverage: some are offline for hours and 30 % have no signal at all. At 00:10 the organiser (the **issuer**) revokes a stolen ticket. Each panel below shows the same 60 scanners; **red scanners would still accept the stolen ticket, green ones know it is revoked**. Squares are scanners with no internet. Every moving comet is a real transfer from the simulation: **gold** = straight from the issuer, **cyan** = gossip from a neighbouring scanner, **magenta** = carried by a visitor. The small chart in each panel tracks coverage over time.
 
 ![Animated revocation propagation](docs/img/propagation.gif)
 
